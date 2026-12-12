@@ -1,5 +1,6 @@
 # x-outlier-audit
 
+[![tests](https://github.com/lovgolf/x-outlier-audit/actions/workflows/tests.yml/badge.svg)](https://github.com/lovgolf/x-outlier-audit/actions/workflows/tests.yml)
 [![license: MIT](https://img.shields.io/badge/license-MIT-blue.svg)](LICENSE)
 
 Give it a file of posts. It tells you which ones beat their author's usual numbers, by how much, and what they had in common. It works from files on your computer, so there is **no API key, no login and no network**.
