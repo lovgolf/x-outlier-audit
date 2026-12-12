@@ -1,0 +1,14 @@
+__pycache__/
+*.pyc
+.pytest_cache/
+*.egg-info/
+build/
+dist/
+.venv/
+
+# Your own exports and reports stay local.
+my_*.csv
+my_*.json
+*.local.csv
+*.local.json
+report.md

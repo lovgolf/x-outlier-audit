@@ -1,0 +1,21 @@
+[build-system]
+requires = ["setuptools>=61"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "x-outlier-audit"
+version = "0.1.0"
+description = "Offline audit of X posts: finds posts that beat their author's median, with ratios, format tags and a markdown report."
+readme = "README.md"
+license = { text = "MIT" }
+requires-python = ">=3.10"
+dependencies = []
+
+[project.scripts]
+x-outlier-audit = "x_outlier_audit.cli:main"
+
+[tool.setuptools]
+packages = ["x_outlier_audit"]
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
